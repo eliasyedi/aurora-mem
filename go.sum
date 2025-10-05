@@ -1,0 +1,4 @@
+github.com/eliasyedi/aurora-time-wheel v1.1.0 h1:badUCuUD5aIUij9hJHkL6LUqhX+TFSjnk8zb8GpYNFk=
+github.com/eliasyedi/aurora-time-wheel v1.1.0/go.mod h1:u5nRWHCsCutoUoZHCxxYN9jfSl6/cKEfUNwC38DX+Y4=
+github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
+github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
